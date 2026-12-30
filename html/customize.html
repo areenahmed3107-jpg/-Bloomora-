@@ -1,0 +1,1091 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Build Your Own Bouquet | Bloomora</title>
+    <link rel="icon" type="image/svg+xml" href="../images/bloomora-logo.svg">
+
+    <meta name="description" content="Create a personal bouquet with your choice of flowers, wrapping and finishing touches.">
+    <meta name="robots" content="index,follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Build Your Own Bouquet | Bloomora">
+    <meta property="og:description" content="Create a personal bouquet with your choice of flowers, wrapping and finishing touches.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body data-page="customize">
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+
+        <div class="announcement-track">
+
+            <span>
+                WHERE EVERY PETAL TELLS A STORY
+                ✦ HANDCRAFTED WITH LOVE
+                ✦ DELIVERING BEAUTY TO YOUR DOORSTEP
+                ✦
+            </span>
+
+            <span>
+                WHERE EVERY PETAL TELLS A STORY
+                ✦ HANDCRAFTED WITH LOVE
+                ✦ DELIVERING BEAUTY TO YOUR DOORSTEP
+                ✦
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <!-- Menu Button -->
+            <button
+                class="menu-button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#siteMenu"
+                aria-label="Open menu">
+
+                <i class="bi bi-list"></i>
+
+            </button>
+
+            <!-- Brand Logo -->
+            <a class="brand" href="index.html">
+
+                <span class="brand-name">
+                    BLOOMORA
+                </span>
+
+                <span class="brand-tag">
+                    WHERE EVERY PETAL TELLS A STORY
+                </span>
+
+            </a>
+
+            <!-- Header Icons -->
+            <div class="header-icons">
+
+                <button
+                    class="header-icon"
+                    id="searchButton"
+                    aria-label="Search">
+
+                    <i class="bi bi-search"></i>
+
+                </button>
+
+                <a
+                    class="header-icon"
+                    href="login.html"
+                    aria-label="Account">
+
+                    <i class="bi bi-person"></i>
+
+                </a>
+
+                <a
+                    class="header-icon"
+                    href="cart.html"
+                    aria-label="Shopping bag">
+
+                    <i class="bi bi-bag"></i>
+
+                    <span class="cart-count">0</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Search Panel -->
+        <div class="search-panel" id="searchPanel">
+
+            <form class="search-form" id="searchForm">
+
+                <input
+                    id="searchInput"
+                    type="search"
+                    placeholder="Search bouquets, flowers, occasions..."
+                    aria-label="Search Bloomora">
+
+                <button type="submit">
+                    <i class="bi bi-search"></i>
+                </button>
+
+                <button
+                    type="button"
+                    id="closeSearch"
+                    aria-label="Close search">
+
+                    <i class="bi bi-x-lg"></i>
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </header>
+
+    <!-- Offcanvas Menu -->
+    <div
+        class="offcanvas offcanvas-start"
+        tabindex="-1"
+        id="siteMenu">
+
+        <div class="offcanvas-header">
+
+            <h5 class="offcanvas-title">
+                BLOOMORA
+            </h5>
+
+            <button
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close">
+            </button>
+
+        </div>
+
+        <!-- Menu Links -->
+        <ul class="menu-links">
+
+            <li>
+                <a href="index.html"><i class="bi bi-house-door menu-icon" aria-hidden="true"></i>Home</a>
+            </li>
+
+            <li>
+                <a href="shop.html"><i class="bi bi-flower1 menu-icon" aria-hidden="true"></i>Shop All Flowers</a>
+            </li>
+
+            <li>
+                <a href="occasions.html"><i class="bi bi-calendar-heart menu-icon" aria-hidden="true"></i>Shop by Occasion</a>
+            </li>
+
+            <li>
+                <a href="customize.html"><i class="bi bi-flower3 menu-icon" aria-hidden="true"></i>Build Your Bouquet</a>
+            </li>
+
+            <li>
+                <a href="about.html"><i class="bi bi-heart menu-icon" aria-hidden="true"></i>Our Story</a>
+            </li>
+
+            <li>
+                <a href="contact.html"><i class="bi bi-envelope menu-icon" aria-hidden="true"></i>Contact</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- Main Section -->
+    <main>
+
+        <!-- Page Hero -->
+        <section class="page-hero customize-hero">
+
+            <span class="eyebrow">
+                A personal touch
+            </span>
+
+            <h1 class="display-title">
+                Build your own bouquet.
+            </h1>
+
+            <p class="lead-copy mx-auto">
+                A little creativity, a few favourite blooms, and something that feels entirely yours.
+            </p>
+
+        </section>
+
+        <!-- Bouquet Customization Section -->
+        <section class="section-pad">
+
+            <div class="customization-choice" role="tablist" aria-label="Choose what you want to customize">
+                <button type="button" class="customization-choice-option active" id="flowerChoiceTab"
+                    data-target="flowerFormPanel" role="tab" aria-selected="true" aria-controls="flowerFormPanel">
+                    <i class="bi bi-flower1" aria-hidden="true"></i>
+                    <span>
+                        <strong>Customize Flowers</strong>
+                        <small>Build your bouquet</small>
+                    </span>
+                </button>
+                <button type="button" class="customization-choice-option" id="cardChoiceTab"
+                    data-target="cardFormPanel" role="tab" aria-selected="false" aria-controls="cardFormPanel">
+                    <i class="bi bi-envelope-heart" aria-hidden="true"></i>
+                    <span>
+                        <strong>Customize Cards</strong>
+                        <small>Choose one or mix designs</small>
+                    </span>
+                </button>
+            </div>
+
+            <div class="row g-5">
+
+                <!-- Left Column: Customization Form -->
+                <div class="col-lg-7">
+
+                    <div id="flowerFormPanel" role="tabpanel" aria-labelledby="flowerChoiceTab">
+                    <form id="flowerForm">
+
+                        <!-- Step 01: Choose Flowers -->
+                        <h2 class="section-title">
+                            01. Choose your blooms
+                        </h2>
+
+                        <div class="row g-3">
+
+                            <!-- Flower Selection -->
+                            <div class="col-12">
+                                <label class="form-label">Choose your flowers</label>
+                                <input type="hidden" id="flowerChoice" value="Pink Rose Bouquet">
+
+                                <div class="flower-picker" role="radiogroup" aria-label="Flower selection">
+                                    <label class="flower-option">
+                                        <input type="radio" name="flowerChoiceCard" value="Pink Rose Bouquet"
+                                            data-image="../images/new1%20.jpg" checked>
+                                        <img src="../images/new1%20.jpg"
+                                            alt="Pink rose flower bouquet" loading="lazy">
+                                        <span>Pink Rose Bouquet</span>
+                                    </label>
+
+                                    <label class="flower-option">
+                                        <input type="radio" name="flowerChoiceCard" value="Pink Celebration"
+                                            data-image="../images/new%202.jpg">
+                                        <img src="../images/new%202.jpg"
+                                            alt="Pink celebration flower bouquet" loading="lazy">
+                                        <span>Pink Celebration</span>
+                                    </label>
+
+                                    <label class="flower-option">
+                                        <input type="radio" name="flowerChoiceCard" value="Sunflower Joy"
+                                            data-image="../images/new%203.jpg">
+                                        <img src="../images/new%203.jpg"
+                                            alt="Sunflower celebration flower bouquet" loading="lazy">
+                                        <span>Sunflower Joy</span>
+                                    </label>
+
+                                    <label class="flower-option">
+                                        <input type="radio" name="flowerChoiceCard" value="Sunlit Daisy Rose"
+                                            data-image="../images/new%204.jpg">
+                                        <img src="../images/new%204.jpg"
+                                            alt="Yellow rose and daisy flower bouquet" loading="lazy">
+                                        <span>Sunlit Daisy Rose</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Colour Selection -->
+                            <div class="col-md-6">
+
+                                <label class="form-label">
+                                    Colour mood
+                                </label>
+
+                                <select class="form-select" id="colourChoice">
+
+                                    <option>
+                                        Blush & cream
+                                    </option>
+
+                                    <option>
+                                        Romantic reds
+                                    </option>
+
+                                    <option>
+                                        Pastel garden
+                                    </option>
+
+                                    <option>
+                                        Bright & joyful
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <!-- Bouquet Size -->
+                            <div class="col-md-6">
+
+                                <label class="form-label">
+                                    Bouquet size
+                                </label>
+
+                                <select class="form-select" id="sizeChoice">
+
+                                    <option value="2500">
+                                        Petite — ₨ 2,500
+                                    </option>
+
+                                    <option value="3500">
+                                        Classic — ₨ 3,500
+                                    </option>
+
+                                    <option value="5000">
+                                        Abundant — ₨ 5,000
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <!-- Wrapping Selection -->
+                            <div class="col-md-6">
+
+                                <label class="form-label">
+                                    Wrapping
+                                </label>
+
+                                <select class="form-select" id="wrapChoice">
+
+                                    <option>
+                                        Signature sand paper
+                                    </option>
+
+                                    <option>
+                                        Rose-gold tissue
+                                    </option>
+
+                                    <option>
+                                        Natural kraft wrap
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                        <label class="form-label mt-4" for="flowerNote">Special flower instructions</label>
+                        <textarea class="form-control" id="flowerNote" rows="4" maxlength="180"
+                            placeholder="Tell us if you prefer a certain flower, colour shade or arrangement style..."></textarea>
+                        <div class="form-text">Up to 180 characters.</div>
+
+                        <button
+                            type="submit"
+                            class="btn-bloom mt-4">
+
+                            Add custom bouquet to bag
+
+                        </button>
+
+                    </form>
+                    </div>
+
+                    <div id="cardFormPanel" role="tabpanel" aria-labelledby="cardChoiceTab" hidden>
+                        <form id="cardForm">
+                            <h2 class="section-title">Customize your cards</h2>
+                            <p class="muted">Choose one card design or mix several designs for your order.</p>
+
+                            <div class="card-mode-selector" role="radiogroup" aria-label="Card selection type">
+                                <label class="card-mode-option">
+                                    <input type="radio" name="standaloneCardMode" value="single" checked>
+                                    One design
+                                </label>
+                                <label class="card-mode-option">
+                                    <input type="radio" name="standaloneCardMode" value="mixed">
+                                    Mix designs
+                                </label>
+                            </div>
+
+                            <p class="form-text card-mix-help" id="standaloneCardHelp">
+                                Select one card design and enter the quantity.
+                            </p>
+
+                            <div class="gift-card-picker" id="standaloneCardPicker">
+                                <label class="gift-card-option">
+                                    <input type="checkbox" name="standaloneGiftCard" value="Ruby Bloom Card"
+                                        data-image="../images/cards%201.jpg" checked>
+                                    <img class="gift-card-preview" src="../images/cards%201.jpg"
+                                        alt="Ruby Bloom Card greeting card design" loading="lazy">
+                                    <span class="gift-card-name">Ruby Bloom Card</span>
+                                    <span class="card-quantity-control" hidden>
+                                        <span>Quantity</span>
+                                        <input class="form-control standalone-card-qty" type="number" min="0" max="99" value="1">
+                                    </span>
+                                </label>
+                                <label class="gift-card-option">
+                                    <input type="checkbox" name="standaloneGiftCard" value="Blush Garden Card"
+                                        data-image="../images/cards%202.jpg">
+                                    <img class="gift-card-preview" src="../images/cards%202.jpg"
+                                        alt="Blush Garden Card greeting card design" loading="lazy">
+                                    <span class="gift-card-name">Blush Garden Card</span>
+                                    <span class="card-quantity-control" hidden>
+                                        <span>Quantity</span>
+                                        <input class="form-control standalone-card-qty" type="number" min="0" max="99" value="0">
+                                    </span>
+                                </label>
+                                <label class="gift-card-option">
+                                    <input type="checkbox" name="standaloneGiftCard" value="Rose Petal Card"
+                                        data-image="../images/crds%203.jpg">
+                                    <img class="gift-card-preview" src="../images/crds%203.jpg"
+                                        alt="Rose Petal Card greeting card design" loading="lazy">
+                                    <span class="gift-card-name">Rose Petal Card</span>
+                                    <span class="card-quantity-control" hidden>
+                                        <span>Quantity</span>
+                                        <input class="form-control standalone-card-qty" type="number" min="0" max="99" value="0">
+                                    </span>
+                                </label>
+                                <label class="gift-card-option">
+                                    <input type="checkbox" name="standaloneGiftCard" value="Burgundy Love Card"
+                                        data-image="../images/cards%204.jpg">
+                                    <img class="gift-card-preview" src="../images/cards%204.jpg"
+                                        alt="Burgundy Love Card greeting card design" loading="lazy">
+                                    <span class="gift-card-name">Burgundy Love Card</span>
+                                    <span class="card-quantity-control" hidden>
+                                        <span>Quantity</span>
+                                        <input class="form-control standalone-card-qty" type="number" min="0" max="99" value="0">
+                                    </span>
+                                </label>
+                                <label class="gift-card-option">
+                                    <input type="checkbox" name="standaloneGiftCard" value="Pink Blossom Card"
+                                        data-image="../images/cards%205.jpg">
+                                    <img class="gift-card-preview" src="../images/cards%205.jpg"
+                                        alt="Pink Blossom Card greeting card design" loading="lazy">
+                                    <span class="gift-card-name">Pink Blossom Card</span>
+                                    <span class="card-quantity-control" hidden>
+                                        <span>Quantity</span>
+                                        <input class="form-control standalone-card-qty" type="number" min="0" max="99" value="0">
+                                    </span>
+                                </label>
+                                <label class="gift-card-option">
+                                    <input type="checkbox" name="standaloneGiftCard" value="Little Love Card"
+                                        data-image="../images/cards%207.jpg">
+                                    <img class="gift-card-preview" src="../images/cards%207.jpg"
+                                        alt="Little Love Card greeting card design" loading="lazy">
+                                    <span class="gift-card-name">Little Love Card</span>
+                                    <span class="card-quantity-control" hidden>
+                                        <span>Quantity</span>
+                                        <input class="form-control standalone-card-qty" type="number" min="0" max="99" value="0">
+                                    </span>
+                                </label>
+                                <label class="gift-card-option">
+                                    <input type="checkbox" name="standaloneGiftCard" value="Crimson Floral Card"
+                                        data-image="../images/image%2002.jpg">
+                                    <img class="gift-card-preview" src="../images/image%2002.jpg" alt="Crimson Floral Card greeting card design" loading="lazy">
+                                    <span class="gift-card-name">Crimson Floral Card</span>
+                                    <span class="card-quantity-control" hidden><span>Quantity</span><input class="form-control standalone-card-qty" type="number" min="0" max="99" value="0"></span>
+                                </label>
+                                <label class="gift-card-option">
+                                    <input type="checkbox" name="standaloneGiftCard" value="Ruby Ribbon Card"
+                                        data-image="../images/Image%2004.jpg">
+                                    <img class="gift-card-preview" src="../images/Image%2004.jpg" alt="Ruby Ribbon Card greeting card design" loading="lazy">
+                                    <span class="gift-card-name">Ruby Ribbon Card</span>
+                                    <span class="card-quantity-control" hidden><span>Quantity</span><input class="form-control standalone-card-qty" type="number" min="0" max="99" value="0"></span>
+                                </label>
+                                <label class="gift-card-option">
+                                    <input type="checkbox" name="standaloneGiftCard" value="Blush Wishes Card"
+                                        data-image="../images/image%2007.jpg">
+                                    <img class="gift-card-preview" src="../images/image%2007.jpg" alt="Blush Wishes Card greeting card design" loading="lazy">
+                                    <span class="gift-card-name">Blush Wishes Card</span>
+                                    <span class="card-quantity-control" hidden><span>Quantity</span><input class="form-control standalone-card-qty" type="number" min="0" max="99" value="0"></span>
+                                </label>
+                                <label class="gift-card-option">
+                                    <input type="checkbox" name="standaloneGiftCard" value="Joyful Bloom Card"
+                                        data-image="../images/image%2010.jpg">
+                                    <img class="gift-card-preview" src="../images/image%2010.jpg" alt="Joyful Bloom Card greeting card design" loading="lazy">
+                                    <span class="gift-card-name">Joyful Bloom Card</span>
+                                    <span class="card-quantity-control" hidden><span>Quantity</span><input class="form-control standalone-card-qty" type="number" min="0" max="99" value="0"></span>
+                                </label>
+                                <label class="gift-card-option">
+                                    <input type="checkbox" name="standaloneGiftCard" value="Meaningful Moments Card"
+                                        data-image="../images/image%2011.jpg">
+                                    <img class="gift-card-preview" src="../images/image%2011.jpg" alt="Meaningful Moments Card greeting card design" loading="lazy">
+                                    <span class="gift-card-name">Meaningful Moments Card</span>
+                                    <span class="card-quantity-control" hidden><span>Quantity</span><input class="form-control standalone-card-qty" type="number" min="0" max="99" value="0"></span>
+                                </label>
+                                <label class="gift-card-option">
+                                    <input type="checkbox" name="standaloneGiftCard" value="Everlasting Love Card"
+                                        data-image="../images/image%2019.jpg">
+                                    <img class="gift-card-preview" src="../images/image%2019.jpg" alt="Everlasting Love Card greeting card design" loading="lazy">
+                                    <span class="gift-card-name">Everlasting Love Card</span>
+                                    <span class="card-quantity-control" hidden><span>Quantity</span><input class="form-control standalone-card-qty" type="number" min="0" max="99" value="0"></span>
+                                </label>
+                            </div>
+
+                            <p class="card-mix-error" id="standaloneCardError" role="alert" hidden></p>
+
+                            <div class="row g-3 mt-1">
+                                <div class="col-md-6">
+                                    <label class="form-label" for="cardRecipient">Recipient name</label>
+                                    <input class="form-control" id="cardRecipient" maxlength="80" placeholder="Who is it for?">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="cardQuantity">Card quantity</label>
+                                    <input class="form-control" id="cardQuantity" type="number" min="1" max="99" value="1">
+                                </div>
+                            </div>
+
+                            <label class="form-label mt-3" for="standaloneCardMessage">Write your card message</label>
+                            <textarea class="form-control" id="standaloneCardMessage" rows="5" maxlength="180"
+                                placeholder="Write a heartfelt message..."></textarea>
+                            <div class="form-text">Up to 180 characters.</div>
+
+                            <button type="submit" class="btn-bloom mt-4">Add customized cards to bag</button>
+                        </form>
+                    </div>
+
+                </div>
+
+                <!-- Right Column: Bouquet Preview -->
+                <div class="col-lg-5">
+
+                    <div class="summary-box">
+
+                        <span class="eyebrow">
+                            Your creation
+                        </span>
+
+                        <h3 class="section-title">
+                            A bouquet with meaning.
+                        </h3>
+
+                        <p class="muted" id="customSummaryText">
+                            Choose the details on the left.
+                            We'll bring your idea to life with care.
+                        </p>
+
+                        <!-- Bouquet Image -->
+                        <img
+                            class="w-100 mt-3"
+                            style="height: 270px; object-fit: cover;"
+                            src="../images/new1%20.jpg"
+                            id="customPreviewImage"
+                            alt="Soft seasonal flower bouquet">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-grid">
+
+            <!-- Footer Brand -->
+            <div>
+
+                <div class="footer-brand">
+                    BLOOMORA
+                </div>
+
+                <p>
+                    Thoughtful flowers for life's most meaningful moments.
+                    Handcrafted with care, wrapped with love.
+                </p>
+
+                <p class="eyebrow">
+                    Where every petal tells a story
+                </p>
+
+            </div>
+
+            <!-- Explore Links -->
+            <div>
+
+                <h4>Explore</h4>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="shop.html">Shop flowers</a>
+                    </li>
+
+                    <li>
+                        <a href="occasions.html">Occasions</a>
+                    </li>
+
+                    <li>
+                        <a href="customize.html">Build a bouquet</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">Our story</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact Links -->
+            <div>
+
+                <h4>We are here</h4>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="contact.html">Contact us</a>
+                    </li>
+
+                    <li>
+                        <a href="cart.html">Shopping bag</a>
+                    </li>
+
+                    <li>
+                        <a href="login.html">My account</a>
+                    </li>
+
+                    <li>
+                        <a href="checkout.html">Checkout</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Newsletter -->
+            <div>
+
+                <h4>A little note from us</h4>
+
+                <p>
+                    Sign up for seasonal inspiration, new arrivals and thoughtful gifting ideas.
+                </p>
+
+                <form class="newsletter-form">
+
+                    <input
+                        class="form-control mb-2"
+                        type="email"
+                        placeholder="Your email address"
+                        required>
+
+                    <button
+                        class="btn-bloom"
+                        type="submit">
+
+                        Join our list
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 Bloomora. All rights reserved.
+            </span>
+
+            <span>
+                Made with care, petal by petal.
+            </span>
+
+        </div>
+
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Common JavaScript -->
+    <script>
+
+        $(function () {
+
+            // Get Cart Data
+            const getCart = () => JSON.parse(
+                localStorage.getItem('bloomoraCart') || '[]'
+            );
+
+            // Save Cart Data
+            const saveCart = c => {
+
+                localStorage.setItem(
+                    'bloomoraCart',
+                    JSON.stringify(c)
+                );
+
+                updateCount();
+
+            };
+
+            // Update Cart Count
+            function updateCount() {
+
+                $('.cart-count').text(
+                    getCart().reduce(
+                        (s, x) => s + (Number(x.qty) || 0),
+                        0
+                    )
+                );
+
+            }
+
+            // Initial Cart Count
+            updateCount();
+
+            // Open Search Panel
+            $('#searchButton').on('click', () => {
+                $('#searchPanel').toggleClass('open');
+            });
+
+            // Close Search Panel
+            $('#closeSearch').on('click', () => {
+                $('#searchPanel').removeClass('open');
+            });
+
+            // Search Form
+            $('#searchForm').on('submit', function (e) {
+
+                e.preventDefault();
+
+                const q = $('#searchInput').val().trim();
+
+                if (q) {
+
+                    location.href = 'shop.html?q=' + encodeURIComponent(q);
+
+                }
+
+            });
+
+            // Add Product to Cart
+            $('.add-to-cart').on('click', function () {
+
+                let c = getCart();
+
+                let n = $(this).data('name');
+
+                let item = c.find(x => x.name === n);
+
+                if (item) {
+
+                    item.qty++;
+
+                } else {
+
+                    c.push({
+                        name: n,
+                        price: Number($(this).data('price')),
+                        image: $(this).data('image'),
+                        qty: 1
+                    });
+
+                }
+
+                saveCart(c);
+
+                $(this).text('Added ✓');
+
+                setTimeout(() => {
+                    $(this).text('Add to bag');
+                }, 1200);
+
+            });
+
+            // Newsletter Form
+            $('.newsletter-form').on('submit', function (e) {
+
+                e.preventDefault();
+
+                alert('Thank you for joining the Bloomora list!');
+
+            });
+
+            // Form Submission
+            $('.contact-form, .auth-demo-form, .checkout-form').on('submit', function (e) {
+
+                e.preventDefault();
+
+                if (this.checkValidity()) {
+
+                    alert(
+                        'Thank you! This is a front-end demo; no information has been sent or stored on a server.'
+                    );
+
+                    this.reset();
+
+                }
+
+            });
+
+            // Remove Cart Item
+            $('.remove-item').on('click', function () {
+
+                let c = getCart();
+
+                c.splice(Number($(this).data('index')), 1);
+
+                saveCart(c);
+
+                location.reload();
+
+            });
+
+            // Update Product Quantity
+            $('.qty-input').on('change', function () {
+
+                let c = getCart();
+
+                let i = Number($(this).data('index'));
+
+                c[i].qty = Math.max(1, Number(this.value) || 1);
+
+                saveCart(c);
+
+                location.reload();
+
+            });
+
+            // Show / Hide Password
+            $('.toggle-password').on('click', function () {
+
+                let x = $($(this).data('target'));
+
+                x.attr(
+                    'type',
+                    x.attr('type') === 'password' ? 'text' : 'password'
+                );
+
+            });
+
+        });
+
+    </script>
+
+    <!-- Custom Bouquet JavaScript -->
+    <script>
+
+        $(function () {
+            const $flowerChoiceTab = $("#flowerChoiceTab");
+            const $cardChoiceTab = $("#cardChoiceTab");
+
+            function showCustomizationPanel(target) {
+                const flowers = target === "flowerFormPanel";
+                $("#flowerFormPanel").prop("hidden", !flowers);
+                $("#cardFormPanel").prop("hidden", flowers);
+                $flowerChoiceTab.toggleClass("active", flowers).attr("aria-selected", flowers);
+                $cardChoiceTab.toggleClass("active", !flowers).attr("aria-selected", !flowers);
+
+                if (flowers) {
+                    $("#customPreviewImage")
+                        .attr("src", flowerImages[$("#flowerChoice").val()] || "../images/new1%20.jpg")
+                        .attr("alt", "Custom flower bouquet preview");
+                    $("#customSummaryText").text("Choose your favourite flowers, size, colour and wrapping.");
+                } else {
+                    const selectedCard = $('input[name="standaloneGiftCard"]:checked').first();
+                    $("#customPreviewImage")
+                        .attr("src", selectedCard.data("image") || "../images/cards%201.jpg")
+                        .attr("alt", "Custom greeting card preview");
+                    $("#customSummaryText").text("Choose a card design, quantity and add your personal message.");
+                }
+            }
+
+            $(".customization-choice-option").on("click", function () {
+                showCustomizationPanel($(this).data("target"));
+            });
+
+            const flowerImages = {
+                "Pink Rose Bouquet": "../images/new1%20.jpg",
+                "Pink Celebration": "../images/new%202.jpg",
+                "Sunflower Joy": "../images/new%203.jpg",
+                "Sunlit Daisy Rose": "../images/new%204.jpg"
+            };
+
+            const params = new URLSearchParams(window.location.search);
+            showCustomizationPanel(params.get("type") === "cards" ? "cardFormPanel" : "flowerFormPanel");
+
+            $("#flowerChoice, #colourChoice, #sizeChoice, #wrapChoice").on("change", function () {
+                $("#customPreviewImage").attr("src", flowerImages[$("#flowerChoice").val()]);
+                $("#customSummaryText").text(
+                    $("#flowerChoice").val() + " — " +
+                    $("#colourChoice").val() + " — " +
+                    $("#wrapChoice").val()
+                );
+            });
+
+            $('input[name="flowerChoiceCard"]').on("change", function () {
+                const flowerName = $(this).val();
+                const flowerImage = $(this).data("image");
+                $("#flowerChoice").val(flowerName);
+                $("#customPreviewImage")
+                    .attr("src", flowerImage)
+                    .attr("alt", flowerName + " flower bouquet preview");
+                $("#customSummaryText").text(
+                    flowerName + " — " +
+                    $("#colourChoice").val() + " — " +
+                    $("#wrapChoice").val()
+                );
+            });
+
+            $("#flowerForm").on("submit", function (e) {
+                e.preventDefault();
+                const c = JSON.parse(localStorage.getItem("bloomoraCart") || "[]");
+                c.push({
+                    name: "Custom bouquet — " + $("#flowerChoice").val(),
+                    price: Number($("#sizeChoice").val()),
+                    image: flowerImages[$("#flowerChoice").val()],
+                    qty: 1,
+                    details:
+                        "Colour: " + $("#colourChoice").val() +
+                        ", Wrap: " + $("#wrapChoice").val() +
+                        ($("#flowerNote").val().trim() ? ", Instructions: " + $("#flowerNote").val().trim() : "")
+                });
+                localStorage.setItem("bloomoraCart", JSON.stringify(c));
+                alert("Your custom bouquet has been added to your bag.");
+                location.href = "cart.html";
+            });
+
+            const $standaloneCardOptions = $('input[name="standaloneGiftCard"]');
+            const $standaloneCardQuantities = $(".standalone-card-qty");
+
+            function updateStandaloneCardMode() {
+                const mixed = $('input[name="standaloneCardMode"]:checked').val() === "mixed";
+                $("#standaloneCardPicker .card-quantity-control").prop("hidden", !mixed);
+                $("#standaloneCardHelp").text(
+                    mixed
+                        ? "Choose at least two designs and set quantity for each."
+                        : "Select one card design and enter the quantity below."
+                );
+                $("#cardQuantity").prop("disabled", mixed);
+
+                if (!mixed) {
+                    if (!$standaloneCardOptions.filter(":checked").length) {
+                        $standaloneCardOptions.first().prop("checked", true);
+                    }
+                    let kept = false;
+                    $standaloneCardOptions.each(function (index) {
+                        const keep = this.checked && !kept;
+                        this.checked = keep;
+                        $standaloneCardQuantities.eq(index).val(keep ? $("#cardQuantity").val() || 1 : 0);
+                        kept = kept || keep;
+                    });
+                }
+                $("#standaloneCardError").text("").prop("hidden", true);
+            }
+
+            $('input[name="standaloneCardMode"]').on("change", updateStandaloneCardMode);
+
+            $standaloneCardOptions.on("change", function () {
+                const mixed = $('input[name="standaloneCardMode"]:checked').val() === "mixed";
+                const index = $standaloneCardOptions.index(this);
+
+                if (!mixed) {
+                    if (!this.checked) {
+                        this.checked = true;
+                        return;
+                    }
+                    $standaloneCardOptions.not(this).prop("checked", false);
+                    $standaloneCardQuantities.val(0);
+                    $standaloneCardQuantities.eq(index).val($("#cardQuantity").val() || 1);
+                } else {
+                    $standaloneCardQuantities.eq(index).val(this.checked ? 1 : 0);
+                }
+
+                $("#customPreviewImage")
+                    .attr("src", $(this).data("image"))
+                    .attr("alt", this.value + " greeting card preview");
+                $("#customSummaryText").text(this.value);
+            });
+
+            $standaloneCardQuantities.on("input change", function () {
+                const quantity = Math.min(99, Math.max(0, Math.floor(Number(this.value) || 0)));
+                this.value = quantity;
+                $standaloneCardOptions.eq($standaloneCardQuantities.index(this)).prop("checked", quantity > 0);
+            });
+
+            $("#cardQuantity").on("input change", function () {
+                const quantity = Math.min(99, Math.max(1, Math.floor(Number(this.value) || 1)));
+                this.value = quantity;
+                if ($('input[name="standaloneCardMode"]:checked').val() === "single") {
+                    $standaloneCardQuantities.val(0);
+                    const selectedIndex = $standaloneCardOptions.index($standaloneCardOptions.filter(":checked").first());
+                    $standaloneCardQuantities.eq(selectedIndex).val(quantity);
+                }
+            });
+
+            $("#cardForm").on("submit", function (e) {
+                e.preventDefault();
+                const mixed = $('input[name="standaloneCardMode"]:checked').val() === "mixed";
+                const selectedCards = [];
+
+                $standaloneCardOptions.each(function (index) {
+                    const quantity = mixed
+                        ? Number($standaloneCardQuantities.eq(index).val()) || 0
+                        : (this.checked ? Number($("#cardQuantity").val()) || 1 : 0);
+                    if (quantity > 0) {
+                        selectedCards.push({
+                            name: this.value,
+                            quantity: quantity,
+                            image: $(this).data("image")
+                        });
+                    }
+                });
+
+                if (mixed && selectedCards.length < 2) {
+                    $("#standaloneCardError")
+                        .text("Please choose at least two different card designs.")
+                        .prop("hidden", false);
+                    return;
+                }
+
+                const totalQuantity = selectedCards.reduce((sum, card) => sum + card.quantity, 0);
+                const cardLabel = mixed
+                    ? selectedCards.map(card => card.name + " × " + card.quantity).join(", ")
+                    : selectedCards[0].name;
+                const c = JSON.parse(localStorage.getItem("bloomoraCart") || "[]");
+
+                c.push({
+                    name: "Customized " + (mixed ? "mixed cards" : "greeting card"),
+                    price: 350,
+                    image: selectedCards[0].image,
+                    qty: totalQuantity,
+                    giftCard: cardLabel,
+                    giftCards: selectedCards,
+                    giftMessage: $("#standaloneCardMessage").val().trim(),
+                    details: "Recipient: " + ($("#cardRecipient").val().trim() || "Not specified")
+                });
+
+                localStorage.setItem("bloomoraCart", JSON.stringify(c));
+                alert("Your customized cards have been added to your bag.");
+                location.href = "cart.html";
+            });
+
+            updateStandaloneCardMode();
+        });
+
+    </script>
+
+</body>
+
+</html>

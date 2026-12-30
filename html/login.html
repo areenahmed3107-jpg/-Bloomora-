@@ -1,0 +1,604 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Sign In | Bloomora</title>
+    <link rel="icon" type="image/svg+xml" href="../images/bloomora-logo.svg">
+
+    <meta name="description" content="Sign in to your Bloomora account to keep your floral favourites close.">
+    <meta name="robots" content="index,follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sign In | Bloomora">
+    <meta property="og:description" content="Sign in to your Bloomora account to keep your floral favourites close.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body data-page="login">
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+
+        <div class="announcement-track">
+
+            <span>
+                WHERE EVERY PETAL TELLS A STORY
+                ✦ HANDCRAFTED WITH LOVE
+                ✦ DELIVERING BEAUTY TO YOUR DOORSTEP
+                ✦
+            </span>
+
+            <span>
+                WHERE EVERY PETAL TELLS A STORY
+                ✦ HANDCRAFTED WITH LOVE
+                ✦ DELIVERING BEAUTY TO YOUR DOORSTEP
+                ✦
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <!-- Menu Button -->
+            <button
+                class="menu-button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#siteMenu"
+                aria-label="Open menu">
+
+                <i class="bi bi-list"></i>
+
+            </button>
+
+            <!-- Brand Logo -->
+            <a class="brand" href="index.html">
+
+                <span class="brand-name">
+                    BLOOMORA
+                </span>
+
+                <span class="brand-tag">
+                    WHERE EVERY PETAL TELLS A STORY
+                </span>
+
+            </a>
+
+            <!-- Header Icons -->
+            <div class="header-icons">
+
+                <button
+                    class="header-icon"
+                    id="searchButton"
+                    aria-label="Search">
+
+                    <i class="bi bi-search"></i>
+
+                </button>
+
+                <a
+                    class="header-icon"
+                    href="login.html"
+                    aria-label="Account">
+
+                    <i class="bi bi-person"></i>
+
+                </a>
+
+                <a
+                    class="header-icon"
+                    href="cart.html"
+                    aria-label="Shopping bag">
+
+                    <i class="bi bi-bag"></i>
+
+                    <span class="cart-count">0</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Search Panel -->
+        <div class="search-panel" id="searchPanel">
+
+            <form class="search-form" id="searchForm">
+
+                <input
+                    id="searchInput"
+                    type="search"
+                    placeholder="Search bouquets, flowers, occasions..."
+                    aria-label="Search Bloomora">
+
+                <button type="submit">
+                    <i class="bi bi-search"></i>
+                </button>
+
+                <button
+                    type="button"
+                    id="closeSearch"
+                    aria-label="Close search">
+
+                    <i class="bi bi-x-lg"></i>
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </header>
+
+    <!-- Offcanvas Menu -->
+    <div
+        class="offcanvas offcanvas-start"
+        tabindex="-1"
+        id="siteMenu">
+
+        <div class="offcanvas-header">
+
+            <h5 class="offcanvas-title">
+                BLOOMORA
+            </h5>
+
+            <button
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close">
+            </button>
+
+        </div>
+
+        <!-- Menu Links -->
+        <ul class="menu-links">
+
+            <li>
+                <a href="index.html"><i class="bi bi-house-door menu-icon" aria-hidden="true"></i>Home</a>
+            </li>
+
+            <li>
+                <a href="shop.html"><i class="bi bi-flower1 menu-icon" aria-hidden="true"></i>Shop All Flowers</a>
+            </li>
+
+            <li>
+                <a href="occasions.html"><i class="bi bi-calendar-heart menu-icon" aria-hidden="true"></i>Shop by Occasion</a>
+            </li>
+
+            <li>
+                <a href="customize.html"><i class="bi bi-flower3 menu-icon" aria-hidden="true"></i>Build Your Bouquet</a>
+            </li>
+
+            <li>
+                <a href="about.html"><i class="bi bi-heart menu-icon" aria-hidden="true"></i>Our Story</a>
+            </li>
+
+            <li>
+                <a href="contact.html"><i class="bi bi-envelope menu-icon" aria-hidden="true"></i>Contact</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- Main Authentication Section -->
+    <main class="auth-wrap">
+
+        <!-- Left Side Image -->
+        <div
+            class="auth-image"
+            style="background-image: url('../images/new%203.jpg');">
+        </div>
+
+        <!-- Login Form Section -->
+        <section class="auth-form">
+
+            <span class="eyebrow">
+                A little more personal
+            </span>
+
+            <h1>
+                Welcome back to Bloomora
+            </h1>
+
+            <p class="muted">
+                Sign in to revisit your favourites and orders.
+            </p>
+
+            <!-- Login Form -->
+            <form class="auth-demo-form">
+
+                <!-- Email Address -->
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Email address
+                    </label>
+
+                    <input
+                        class="form-control"
+                        type="email"
+                        required>
+
+                </div>
+
+                <!-- Password -->
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Password
+                    </label>
+
+                    <div class="input-group">
+
+                        <input
+                            class="form-control"
+                            id="passwordField"
+                            type="password"
+                            minlength="6"
+                            required>
+
+                        <button
+                            class="btn btn-outline-secondary toggle-password"
+                            type="button"
+                            data-target="#passwordField">
+
+                            Show
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Submit Button -->
+                <button
+                    class="btn-bloom w-100"
+                    type="submit">
+
+                    Sign in
+
+                </button>
+
+            </form>
+
+            <!-- Signup Link -->
+            <p class="mt-4 muted">
+
+                New to Bloomora?
+
+                <a href="signup.html">
+                    <u>Create an account</u>
+                </a>
+
+            </p>
+
+            <!-- Demo Notice -->
+            <p class="notice">
+                Front-end demonstration only. Account information is not securely stored or authenticated.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-grid">
+
+            <!-- Footer Brand -->
+            <div>
+
+                <div class="footer-brand">
+                    BLOOMORA
+                </div>
+
+                <p>
+                    Thoughtful flowers for life's most meaningful moments.
+                    Handcrafted with care, wrapped with love.
+                </p>
+
+                <p class="eyebrow">
+                    Where every petal tells a story
+                </p>
+
+            </div>
+
+            <!-- Explore Links -->
+            <div>
+
+                <h4>Explore</h4>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="shop.html">Shop flowers</a>
+                    </li>
+
+                    <li>
+                        <a href="occasions.html">Occasions</a>
+                    </li>
+
+                    <li>
+                        <a href="customize.html">Build a bouquet</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">Our story</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact Links -->
+            <div>
+
+                <h4>We are here</h4>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="contact.html">Contact us</a>
+                    </li>
+
+                    <li>
+                        <a href="cart.html">Shopping bag</a>
+                    </li>
+
+                    <li>
+                        <a href="login.html">My account</a>
+                    </li>
+
+                    <li>
+                        <a href="checkout.html">Checkout</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Newsletter -->
+            <div>
+
+                <h4>A little note from us</h4>
+
+                <p>
+                    Sign up for seasonal inspiration, new arrivals and thoughtful gifting ideas.
+                </p>
+
+                <form class="newsletter-form">
+
+                    <input
+                        class="form-control mb-2"
+                        type="email"
+                        placeholder="Your email address"
+                        required>
+
+                    <button
+                        class="btn-bloom"
+                        type="submit">
+
+                        Join our list
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 Bloomora. All rights reserved.
+            </span>
+
+            <span>
+                Made with care, petal by petal.
+            </span>
+
+        </div>
+
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script>
+
+        $(function () {
+
+            // Get Cart Data
+            const getCart = () => JSON.parse(
+                localStorage.getItem('bloomoraCart') || '[]'
+            );
+
+            // Save Cart Data
+            const saveCart = c => {
+
+                localStorage.setItem(
+                    'bloomoraCart',
+                    JSON.stringify(c)
+                );
+
+                updateCount();
+
+            };
+
+            // Update Cart Count
+            function updateCount() {
+
+                $('.cart-count').text(
+                    getCart().reduce(
+                        (s, x) => s + (Number(x.qty) || 0),
+                        0
+                    )
+                );
+
+            }
+
+            // Initial Cart Count
+            updateCount();
+
+            // Open Search Panel
+            $('#searchButton').on('click', () => {
+                $('#searchPanel').toggleClass('open');
+            });
+
+            // Close Search Panel
+            $('#closeSearch').on('click', () => {
+                $('#searchPanel').removeClass('open');
+            });
+
+            // Search Form
+            $('#searchForm').on('submit', function (e) {
+
+                e.preventDefault();
+
+                const q = $('#searchInput').val().trim();
+
+                if (q) {
+
+                    location.href = 'shop.html?q=' + encodeURIComponent(q);
+
+                }
+
+            });
+
+            // Add Product to Cart
+            $('.add-to-cart').on('click', function () {
+
+                let c = getCart();
+
+                let n = $(this).data('name');
+
+                let item = c.find(x => x.name === n);
+
+                if (item) {
+
+                    item.qty++;
+
+                } else {
+
+                    c.push({
+                        name: n,
+                        price: Number($(this).data('price')),
+                        image: $(this).data('image'),
+                        qty: 1
+                    });
+
+                }
+
+                saveCart(c);
+
+                $(this).text('Added ✓');
+
+                setTimeout(() => {
+                    $(this).text('Add to bag');
+                }, 1200);
+
+            });
+
+            // Newsletter Form
+            $('.newsletter-form').on('submit', function (e) {
+
+                e.preventDefault();
+
+                alert('Thank you for joining the Bloomora list!');
+
+            });
+
+            // Form Submission
+            $('.contact-form, .auth-demo-form, .checkout-form').on('submit', function (e) {
+
+                e.preventDefault();
+
+                if (this.checkValidity()) {
+
+                    alert(
+                        'Thank you! This is a front-end demo; no information has been sent or stored on a server.'
+                    );
+
+                    this.reset();
+
+                }
+
+            });
+
+            // Remove Cart Item
+            $('.remove-item').on('click', function () {
+
+                let c = getCart();
+
+                c.splice(Number($(this).data('index')), 1);
+
+                saveCart(c);
+
+                location.reload();
+
+            });
+
+            // Update Product Quantity
+            $('.qty-input').on('change', function () {
+
+                let c = getCart();
+
+                let i = Number($(this).data('index'));
+
+                c[i].qty = Math.max(1, Number(this.value) || 1);
+
+                saveCart(c);
+
+                location.reload();
+
+            });
+
+            // Show / Hide Password
+            $('.toggle-password').on('click', function () {
+
+                let x = $($(this).data('target'));
+
+                x.attr(
+                    'type',
+                    x.attr('type') === 'password' ? 'text' : 'password'
+                );
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
