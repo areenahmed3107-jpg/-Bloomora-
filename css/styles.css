@@ -1205,6 +1205,24 @@ body[data-page="shop"] .product-grid {
     row-gap: 36px
 }
 
+body[data-page="shop"] .product-card {
+    height: 100%
+}
+
+body[data-page="shop"] .product-info {
+    min-height: 185px
+}
+
+body[data-page="shop"] .product-info .add-to-cart {
+    margin-top: auto
+}
+
+@media(max-width:380px) {
+    body[data-page="shop"] .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+}
+
 body[data-page="occasions"] .category-tile {
     height: 420px
 }
@@ -1498,7 +1516,15 @@ textarea.form-control {
 }
 
 .auth-image {
-    position: relative
+    position: relative;
+    overflow: hidden
+}
+
+.auth-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover
 }
 
 .auth-image::after {
